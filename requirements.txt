@@ -1,0 +1,9 @@
+streamlit
+opencv-python
+pillow
+numpy
+matplotlib
+plotly
+pandas
+requests
+python-dotenv
